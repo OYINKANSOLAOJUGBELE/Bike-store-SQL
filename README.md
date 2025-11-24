@@ -1,4 +1,4 @@
-# 🚴 Bike Store Analytics Dashboard
+# 🚴 Bike Store Analysis
 
 A comprehensive SQL analytics project for a bike retail business, featuring advanced queries, performance analysis, and interactive data visualizations.
 
